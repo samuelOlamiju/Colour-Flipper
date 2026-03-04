@@ -1,7 +1,7 @@
 const colors = ["#005510", "red", "#ff00dd", "#d9f125", "cyan", "#0036a2", "#1c5832"];
 
 const btn = document.getElementById("btn");
-const notWorking = document.getElementById("does__not__work")
+const notWorking = document.getElementById("hex")
 const color = document.querySelector(".color");
 
 btn.addEventListener("click", function () {
@@ -16,6 +16,6 @@ function getRandomNumber() {
 
 notWorking.addEventListener("click", function(){
     alert(
-        `Sorry mate. Doesn't work yet. Will fix soon.`
+        `Sorry mate, it does nada. Will fix soon.`
     )
 })
